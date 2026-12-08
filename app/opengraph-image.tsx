@@ -31,7 +31,6 @@ export default async function OpengraphImage() {
         }}
       >
         <div style={{ display: "flex", alignItems: "center", gap: "40px" }}>
-          {/* eslint-disable-next-line @next/next/no-img-element -- next/og requires a raw <img> */}
           <img
             src={avatarSrc}
             alt=""
